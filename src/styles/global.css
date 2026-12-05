@@ -1,0 +1,36 @@
+/* Tokens: indigo dye (dominant), white, marigold (accent), status red/amber/green. Font: Hind Siliguri (Bangla + Latin). */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#eef0f8, #0d1230);
+  --card: light-dark(#ffffff, #161d45);
+  --ink: light-dark(#141a3d, #eef0ff);
+  --mute: light-dark(#5b6290, #a6acd6);
+  --line: light-dark(#d9dcef, #2a3266);
+  --indigo: #1f2a6b;
+  --mari: #f5a524;
+  --bar: light-dark(#1f2a6b, #7f8cf0);
+  --red: light-dark(#c62828, #ff6b6b);
+  --amb: light-dark(#b26a00, #ffc04d);
+  --grn: light-dark(#1b7f45, #4cd38a);
+  --radius: 16px;
+  --nav-h: 64px;
+}
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.55 'Hind Siliguri', system-ui, sans-serif;
+  overflow-x: clip;
+}
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--mari); outline-offset: 2px; }
+.muted { color: var(--mute); font-size: 13px; font-weight: 400; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
